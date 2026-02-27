@@ -1,0 +1,5 @@
+{
+  "name": "StreamChat",
+  "description": "Real-time AI chat interface with streaming responses and conversation persistence.",
+  "requestFramePermissions": []
+}
